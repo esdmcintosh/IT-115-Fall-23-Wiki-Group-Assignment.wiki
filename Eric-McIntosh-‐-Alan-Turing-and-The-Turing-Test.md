@@ -6,6 +6,8 @@ During [World War II](https://www.britannica.com/event/World-War-II), Turing was
 
 Turing gave quite possibly the earliest public lecture (London, 1947) to mention computer intelligence, saying, “What we want is a machine that can learn from experience,” and that the “possibility of letting the machine alter its own instructions provides the mechanism for this.” In 1948 he introduced many of the central [concepts](https://www.britannica.com/dictionary/concepts) of AI in a report entitled “Intelligent Machinery.” However, Turing did not publish this paper, and many of his ideas were later reinvented by others. For instance, one of Turing’s original ideas was to train a network of artificial [neurons](https://www.britannica.com/science/neuron) to perform specific tasks, an approach described in the section [Connectionism](https://www.britannica.com/technology/artificial-intelligence/Connectionism#ref219103).
 
+Source: https://www.britannica.com/technology/artificial-intelligence/Alan-Turing-and-the-beginning-of-AI
+
 ***
 
 ## The Turing Test
