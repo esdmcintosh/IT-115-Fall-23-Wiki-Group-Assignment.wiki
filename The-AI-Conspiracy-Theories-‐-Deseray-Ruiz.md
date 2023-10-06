@@ -1,3 +1,3 @@
 The AI Conspiracy Theories 
-Written: Deseray Ruiz
+Written by: Deseray Ruiz
 
