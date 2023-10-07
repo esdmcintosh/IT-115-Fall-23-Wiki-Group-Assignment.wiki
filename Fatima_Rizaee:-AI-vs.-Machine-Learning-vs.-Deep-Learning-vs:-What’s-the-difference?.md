@@ -28,14 +28,5 @@ As our article on deep learning explains, deep learning is a subset of machine l
 Deep learning automates much of the feature extraction piece of the process, eliminating some of the manual human intervention required. It also enables the use of large data sets, earning the title of scalable machine learning. That capability is exciting as we explore the use of unstructured data further, particularly since [over 80% of an organization’s data is estimated to be unstructured](https://www.ibm.com/cloud/blog/structured-vs-unstructured-data). 
 
 Observing patterns in the data allows a deep-learning model to cluster inputs appropriately. Taking the same example from earlier, we could group pictures of pizzas, burgers and tacos into their respective categories based on the similarities or differences identified in the images. A deep-learning model requires more data points to improve accuracy, whereas a machine-learning model relies on less data given its underlying data structure. Enterprises generally use deep learning for more complex tasks, like virtual assistants or fraud detection.
+![](https://images.ctfassets.net/wp1lcwdav1p1/7aSfuCL24ZdzooNkTcZd90/4712a602f1e248b794c1d3631301bef0/image1.png?w=1500&q=60)
 
-What is a neural network?
-Neural networks, also called artificial neural networks (ANNs) or simulated neural networks (SNNs), are a subset of machine learning and are the backbone of deep learning algorithms. They are called “neural” because they mimic how neurons in the brain signal one another.
-
-Neural networks are made up of node layers – an input layer, one or more hidden layers, and an output layer. Each node is an artificial neuron that connects to the next, and each has a weight and threshold value. When one node’s output is above the threshold value, that node is activated and sends its data to the network’s next layer. If it’s below the threshold, no data passes along.
-
-Training data teach neural networks and help improve their accuracy over time. Once the learning algorithms are fined-tuned, they become powerful computer science and AI tools because they allow us to very quickly classify and cluster data. Using neural networks, speech and image recognition tasks can happen in minutes instead of the hours they take when done manually. Google’s search algorithm is a well-known example of a neural network.
-
-## What’s the difference between deep learning and neural networks?
-As mentioned in the explanation of neural networks above, but worth noting more explicitly, the “deep” in deep learning refers to the depth of layers in a neural network. A neural network of more than three layers, including the inputs and the output, can be considered a deep-learning algorithm. That can be represented by the following diagram:
-![](https://www.ibm.com/blog/wp-content/uploads/2023/07/deep-neural-network.png)
