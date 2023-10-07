@@ -6,9 +6,9 @@ Artificial intelligence, the broadest term of the three, is used to classify mac
 ### Categories of AI
 Three main categories of AI are:
 
-Artificial Narrow Intelligence (ANI)
-Artificial General Intelligence (AGI)
-Artificial Super Intelligence (ASI)
+* **Artificial Narrow Intelligence (ANI)**
+* **Artificial General Intelligence (AGI)**
+* **Artificial Super Intelligence (ASI)**
 ANI is considered “weak” AI, whereas the other two types are classified as “strong” AI. We define weak AI by its ability to complete a specific task, like winning a chess game or identifying a particular individual in a series of photos. Natural language processing (NLP) and computer vision, which let companies automate tasks and underpin chatbots and virtual assistants such as Siri and Alexa, are examples of ANI. Computer vision is a factor in the development of self-driving cars.
 
 Stronger forms of AI, like AGI and ASI, incorporate human behaviors more prominently, such as the ability to interpret tone and emotion. Strong AI is defined by its ability compared to humans. Artificial General Intelligence (AGI) would perform on par with another human, while Artificial Super Intelligence (ASI)—also known as superintelligence—would surpass a human’s intelligence and ability. Neither form of Strong AI exists yet, but research in this field is ongoing.
