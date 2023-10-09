@@ -1,4 +1,4 @@
-# HOW IT STARTED
+# How it started
 In the early 20th century, science fiction introduced the concept of artificially intelligent robots, sparking the imagination of visionaries like Alan Turing. Turing believed that machines could think like humans, as outlined in his influential 1950 paper, "Computing Machinery and Intelligence." However, two major obstacles hindered immediate progress.
 
 First, computers of that era lacked a fundamental capability for intelligence: they could execute commands but couldn't store them for future reference. Second, the cost of computing in the early 1950s was prohibitive, making it accessible primarily to prestigious universities and large tech companies.
