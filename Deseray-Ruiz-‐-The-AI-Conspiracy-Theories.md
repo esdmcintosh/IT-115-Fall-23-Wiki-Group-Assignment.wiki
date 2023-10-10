@@ -1,6 +1,4 @@
-The AI Conspiracy Theories 
-Written by: Deseray Ruiz
-
+# AI Conspiracy Theories
 
 When individuals think about “Artificial Intelligence (AI)” and the potential effects that it might have on the world in the future. Most people’s thoughts will go immediately to the 1980’s [science fiction action film](https://en.wikipedia.org/wiki/Science_fiction_action_film) “Terminator” and how a [self-aware ](https://en.wikipedia.org/wiki/Self-aware)military machine network called ‘[Skynet](https://en.wikipedia.org/wiki/Skynet_(Terminator))’ programmed with [synthetic intelligence](https://en.wikipedia.org/wiki/Synthetic_intelligence) became sentient and was aiming to end the world since Skynet saw mankind as a threat to machines. This film was considered as a far-fetch idea about machines gaining consciousness but advances in technology have made this film idea a possibility in our future. 
 
