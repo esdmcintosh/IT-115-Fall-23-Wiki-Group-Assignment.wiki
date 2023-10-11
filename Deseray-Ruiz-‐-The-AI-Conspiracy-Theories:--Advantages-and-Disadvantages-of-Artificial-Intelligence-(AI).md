@@ -9,7 +9,8 @@ According to the Guardian, an [Google engineer](https://www.theguardian.com/tech
 
 ## The Advantages of Artificial Intelligence (AI)
 Artificial Intelligence (AI) is used to describe the creation of computer systems capable of carrying out mundane tasks that normally require human intelligence to complete on a frequent basis. These AI programs could examine massive volumes of data, find patterns, and make predictions or choices using algorithms, statistical models, and machine learning approaches. Applications of AI technology include robotics, self-driving cars, picture identification, and natural language processing. AI aims to develop machines that can reason, learn, and understand in ways that are similar to humans in order to handle complicated problems more effectively than conventional computing techniques. 
-### A few benefits of Artificial Intelligence (AI):
+
+### Benefits of Artificial Intelligence (AI):
 
 **Reduction in Human Error:**
 
@@ -39,7 +40,7 @@ Artificial Intelligence (AI) is used to describe the creation of computer system
 
 With the recent advancements in Artificial Intelligence(AI), it's essential to consider the potential risks and challenges associated with their widespread adoption in our everyday life. AI does present some significant dangers — from job displacement to security and privacy concerns — and encouraging awareness of issues helps us engage in conversations about AI's legal, ethical, and societal implications.
 
-### The biggest risks associated with Artificial intelligence (AI):
+### Risks involving Artificial intelligence (AI):
 
 **Job Displacement:**
 * AI-driven automation has the potential to lead to job losses across various industries, particularly for low-skilled workers. As AI technologies continue to develop and become more efficient, the workforce must adapt and acquire new skills to remain relevant in the changing landscape. This is especially true for lower-skilled workers in the current labor force.
